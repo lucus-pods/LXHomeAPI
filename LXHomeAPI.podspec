@@ -10,5 +10,5 @@ Pod::Spec.new do |s|
   s.swift_version = '5.9'
   s.source       = { :git => 'https://github.com/lucus-pods/LXHomeAPI.git', :tag => s.version.to_s }
   s.source_files = '*.swift'
-  s.dependency 'CTMediator'
+  s.dependency 'CTMediator', '1.0.0'
 end
